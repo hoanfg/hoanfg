@@ -2,7 +2,7 @@
   <img src="./assets/banner.svg" alt="hoanfg — Spatial Econometrics & Remote Sensing" width="100%" />
 </p>
 
-Independent researcher & builder exploring **spatial econometrics**, **remote sensing**, and **reproducible quantitative urban analysis**. My work focuses on turning satellite nighttime radiance into transparent, regression-ready spatial datasets with explicit statistical diagnostics.
+Learning **spatial econometrics**, **remote sensing**, and **reproducible quantitative urban analysis** by building open-source tools. Currently focused on turning satellite nighttime radiance into transparent, regression-ready spatial datasets with explicit statistical diagnostics.
 
 ---
 
