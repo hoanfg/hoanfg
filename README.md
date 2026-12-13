@@ -39,9 +39,9 @@ An open spatial econometrics platform that takes any supported administrative bo
 
 ### Methodological Principles
 
-1. **No black-box defaults** — every spatial weight matrix, permutation floor, clipping rule, and MAUP caveat is exposed directly in the UI and exported metadata.
-2. **Numerical parity first** — custom vectorized spatial statistics are tested in CI against reference implementations (`PySAL` / `esda`) before shipping UI changes.
-3. **Econometrics-ready outputs** — CSV and GeoJSON exports preserve 100% of observations with explicit border-cell flags, UTM centroids, area weights, and LISA regime classifications for Stata, R, or Python panel workflows.
+1. Every spatial weight matrix, permutation floor, clipping rule, and MAUP caveat is exposed directly in the UI and exported metadata.
+2. Custom vectorized spatial statistics are tested in CI against reference implementations (`PySAL` / `esda`) before shipping UI changes.
+3. CSV and GeoJSON exports preserve 100% of observations with explicit border-cell flags, UTM centroids, area weights, and LISA regime classifications for Stata, R, or Python panel workflows.
 
 ---
 
