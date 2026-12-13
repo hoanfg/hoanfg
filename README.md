@@ -8,9 +8,9 @@ Learning **spatial econometrics**, **remote sensing**, and **reproducible quanti
 
 ### Research Focus
 
-- **Nighttime Lights (NTL) Econometrics** — sub-national economic activity measurement from NOAA VIIRS DNB annual composites, radiance concentration (Gini, Lorenz, Pareto tail), and radial urban gradients.
-- **Local Spatial Autocorrelation** — exact conditional-permutation Local Moran's *I* (LISA), Benjamini–Hochberg FDR multiple-testing control, and Space-Time LISA / spatial Markov transitions.
-- **Reproducible Spatial Validation** — explicit MAUP diagnostics (cell-size dependence below 1 km), boundary-cell weighting, cross-validation against GHSL built-up/population layers, and numerical parity audits against `PySAL`/`esda`.
+- **Nighttime Lights (NTL) Econometrics**: sub-national economic activity measurement from NOAA VIIRS DNB annual composites, radiance concentration (Gini, Lorenz, Pareto tail), and radial urban gradients.
+- **Local Spatial Autocorrelation**: exact conditional-permutation Local Moran's *I* (LISA), Benjamini–Hochberg FDR multiple-testing control, and Space-Time LISA / spatial Markov transitions.
+- **Reproducible Spatial Validation**: explicit MAUP diagnostics (cell-size dependence below 1 km), boundary-cell weighting, cross-validation against GHSL built-up/population layers, and numerical parity audits against `PySAL`/`esda`.
 
 ---
 
